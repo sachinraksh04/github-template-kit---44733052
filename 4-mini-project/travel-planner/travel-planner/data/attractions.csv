@@ -1,0 +1,81 @@
+place_id,city,attraction,type,entry_fee,visit_hours,open_days
+P001,Chennai,Marina Beach,Beach,0,2,Daily
+P002,Chennai,Kapaleeshwarar Temple,Temple,0,1.5,Daily
+P003,Chennai,Government Museum,Museum,15,3,Sat-Thu
+P004,Chennai,Fort St. George Museum,Museum,25,2,Sat-Thu
+P005,Chennai,Guindy National Park,Park,20,2.5,Wed-Mon
+P006,Chennai,DakshinaChitra,Heritage,175,3.5,Wed-Mon
+P007,Chennai,Elliot's Beach,Beach,0,1.5,Daily
+P008,Chennai,Semmozhi Poonga,Park,20,1.5,Daily
+P009,Mahabalipuram,Shore Temple,Heritage,40,1.5,Daily
+P010,Mahabalipuram,Pancha Rathas,Heritage,40,1,Daily
+P011,Mahabalipuram,Arjuna's Penance,Heritage,0,1,Daily
+P012,Mahabalipuram,Mahabalipuram Beach,Beach,0,2,Daily
+P013,Mahabalipuram,Crocodile Bank,Park,70,2,Tue-Sun
+P014,Mahabalipuram,Tiger Cave,Heritage,0,1,Daily
+P015,Mahabalipuram,Sthalasayana Perumal Temple,Temple,0,1,Daily
+P016,Mahabalipuram,India Seashell Museum,Museum,150,1.5,Daily
+P017,Madurai,Meenakshi Amman Temple,Temple,0,3,Daily
+P018,Madurai,Thirumalai Nayakkar Palace,Heritage,10,1.5,Daily
+P019,Madurai,Gandhi Memorial Museum,Museum,0,2,Sat-Thu
+P020,Madurai,Alagar Kovil,Temple,0,2.5,Daily
+P021,Madurai,Thiruparankundram Temple,Temple,0,2,Daily
+P022,Madurai,Vandiyur Teppakulam,Heritage,0,1,Daily
+P023,Madurai,Samanar Hills,Heritage,0,2,Daily
+P024,Madurai,Eco Park,Park,20,1.5,Tue-Sun
+P025,Ooty,Botanical Garden,Park,50,2.5,Daily
+P026,Ooty,Rose Garden,Park,40,1.5,Daily
+P027,Ooty,Ooty Lake,Lake,20,2,Daily
+P028,Ooty,Doddabetta Peak,Viewpoint,10,2,Daily
+P029,Ooty,Tea Museum,Museum,20,1.5,Daily
+P030,Ooty,Pykara Falls,Waterfall,10,2.5,Daily
+P031,Ooty,Stone House,Heritage,0,1,Mon-Sat
+P032,Ooty,St. Stephen's Church,Church,0,1,Daily
+P033,Mysuru,Mysore Palace,Heritage,100,2.5,Daily
+P034,Mysuru,Chamundeshwari Temple,Temple,0,2,Daily
+P035,Mysuru,Mysuru Zoo,Park,100,3.5,Wed-Mon
+P036,Mysuru,Brindavan Gardens,Park,50,2.5,Daily
+P037,Mysuru,Rail Museum,Museum,40,1.5,Wed-Mon
+P038,Mysuru,St. Philomena's Cathedral,Church,0,1,Daily
+P039,Mysuru,Jaganmohan Palace Gallery,Museum,75,2,Daily
+P040,Mysuru,Karanji Lake,Lake,50,2,Wed-Mon
+P041,Bengaluru,Lalbagh,Park,30,2,Daily
+P042,Bengaluru,Cubbon Park,Park,0,1.5,Daily
+P043,Bengaluru,Bangalore Palace,Heritage,230,2,Daily
+P044,Bengaluru,Visvesvaraya Museum,Museum,95,3,Daily
+P045,Bengaluru,Tipu's Summer Palace,Heritage,20,1,Daily
+P046,Bengaluru,ISKCON Temple,Temple,0,2,Daily
+P047,Bengaluru,Bull Temple,Temple,0,1,Daily
+P048,Bengaluru,Ulsoor Lake,Lake,0,1,Daily
+P049,Kochi,Fort Kochi Beach,Beach,0,1.5,Daily
+P050,Kochi,Mattancherry Palace,Museum,5,1.5,Sat-Thu
+P051,Kochi,Paradesi Synagogue,Heritage,10,1,Sun-Fri
+P052,Kochi,St. Francis Church,Church,0,1,Daily
+P053,Kochi,Hill Palace Museum,Museum,30,2.5,Tue-Sun
+P054,Kochi,Cherai Beach,Beach,0,3,Daily
+P055,Kochi,Mangalavanam Sanctuary,Park,0,1.5,Daily
+P056,Kochi,Kerala Folklore Museum,Museum,200,2,Daily
+P057,Puducherry,Promenade Beach,Beach,0,1.5,Daily
+P058,Puducherry,Paradise Beach,Beach,300,3,Daily
+P059,Puducherry,Sri Aurobindo Ashram,Heritage,0,1,Daily
+P060,Puducherry,Manakula Vinayagar Temple,Temple,0,1,Daily
+P061,Puducherry,Puducherry Museum,Museum,10,1.5,Tue-Sun
+P062,Puducherry,Botanical Garden,Park,20,1.5,Wed-Mon
+P063,Puducherry,Basilica of Sacred Heart,Church,0,1,Daily
+P064,Puducherry,Serenity Beach,Beach,0,2,Daily
+P065,Hyderabad,Charminar,Heritage,25,1,Daily
+P066,Hyderabad,Golconda Fort,Heritage,25,3,Daily
+P067,Hyderabad,Salar Jung Museum,Museum,50,3,Sat-Thu
+P068,Hyderabad,Chowmahalla Palace,Heritage,100,2,Sat-Thu
+P069,Hyderabad,Birla Mandir,Temple,0,1.5,Daily
+P070,Hyderabad,Hussain Sagar,Lake,0,1.5,Daily
+P071,Hyderabad,Nehru Zoological Park,Park,80,3.5,Tue-Sun
+P072,Hyderabad,Qutb Shahi Tombs,Heritage,40,2,Daily
+P073,Jaipur,Amber Fort,Heritage,100,3,Daily
+P074,Jaipur,Hawa Mahal,Heritage,50,1,Daily
+P075,Jaipur,City Palace,Museum,300,2.5,Daily
+P076,Jaipur,Jantar Mantar,Heritage,50,1.5,Daily
+P077,Jaipur,Albert Hall Museum,Museum,50,2,Daily
+P078,Jaipur,Govind Dev Ji Temple,Temple,0,1,Daily
+P079,Jaipur,Jal Mahal Viewpoint,Lake,0,1,Daily
+P080,Jaipur,Nahargarh Fort,Heritage,50,2.5,Daily

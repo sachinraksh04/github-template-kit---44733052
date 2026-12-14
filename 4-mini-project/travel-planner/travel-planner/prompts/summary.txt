@@ -1,0 +1,3 @@
+Write a friendly trip summary for sharing, at most 60 words, plain text.
+Mention only the city and attractions given. No fees, timings or hours.
+End by reminding the reader to verify timings before travel.
